@@ -1,10 +1,23 @@
 ## Upcoming Release / TODO
 
+(talk to me if you want to implement one of these)
+
+### Functional
+
 - Syntax check
 - Alias use highlighting
-- Smarter auto-complete
+- Smarter auto-complete (macros and UDFs that are in context)
 - Macro / UDF information in tooltips 
 - Find references for macros
+- F3 "Open definition" functionality for macro / udf calls
+- Separate the preferences page into sub pages
+- Fix bug with multi-line comments
+
+### Non-functional
+
+- better logging information
+- tests of some kind
+- use a single file to define Pig version rather than several
 
 ## Past Releases
 ### 1.0.4 / December 27th, 2014
