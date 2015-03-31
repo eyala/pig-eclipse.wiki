@@ -1,12 +1,16 @@
-Pig-Eclipse is an Eclipse plugin that does syntax highlighting and simple auto complete.
+Pig-Eclipse is an Eclipse plugin for working with (Apache) Pig Latin scripts.
 
-Currently Pig 0.11 - 0.13 is supported.
+## Features
 
-Install it from this update site (the update site might be moved to GitHub soon):
+* supports Apache Pig Latin 0.11 - 0.14
+* syntax highlighting
+* open declaration (F3) for macros, defines, and UDF's
+* auto complete - defines, relations, reserved words, built in functions
+* hover information (tooltips) for macro definitions, UDF's and built in functions (javadocs)
+* preferences page for colors, Pig version, auto complete behavior and more
 
-https://pig-eclipse.googlecode.com/svn/trunk/update_site
+## Installation
 
-Pig-Eclipse requires an Eclipse with at least Java 6. It has been tested on Indigo, Juno, Kepler and Luna.
+Install it from this update site:
 
-Name your pig scripts with the extension "pig" or add new file associations in the Window->Preferences->File Associations page.
-
+http://github.com/eyala/pig-eclipse-update-site/raw/master
