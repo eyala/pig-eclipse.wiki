@@ -8,6 +8,7 @@
 - Adding Java UDF calls to the existing Java "find references" (ctrl+shit+g)
 - Separate the preferences page into sub pages or subsections
 - Fix bug with multi-line comments
+- Return CTRL-SHIFT-C commenting functionality from original Pig-Eclipse
 
 ### Non-functional
 
