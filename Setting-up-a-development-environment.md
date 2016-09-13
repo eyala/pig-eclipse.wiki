@@ -15,6 +15,22 @@ In order to set up a development environment, follow the following steps:
 
 **4.** To run Pig-Eclipse, right-click org.apache.pig.contrib.eclipse (the project itself) and choose Run As -> Eclipse Application
 
+# Creating an update site (binaries)
+
+**1.** Choose File -> Export
+
+**2.** Expand Plug-in Development, and choose Deployable features
+
+**3.** Mark the checkbox in "Available Features"
+
+**4.** Choose a directory to put your binaries. You can clone the [pig-eclipse-update-site](https://github.com/eyala/pig-eclipse-update-site/) if you want to compare to my binaries)
+
+**5.** Choose the "Options" tab, and check "Categorize repository". Click Browse and search for a file called category.xml (it's part of the Pig-Eclipse source code_
+
+**6.** Mark "Qualifier replacement" - otherwise unless you change the version, Eclipse will not update to the created binary.
+
+**7.** Click finish. You can install by adding the folder you created as a local update site.
+
 # Useful links for afterward
 
 Here are some links that may help you in understanding Eclipse plugin development
