@@ -4,11 +4,9 @@
 
 - Complete syntax check
 - Alias use highlighting
-- Find references for macros
 - Adding Java UDF calls to the existing Java "find references" (ctrl+shit+g)
 - Separate the preferences page into sub pages or subsections
 - Fix bug with multi-line comments
-- Return CTRL-SHIFT-C commenting functionality from original Pig-Eclipse
 
 ### Non-functional
 
@@ -17,6 +15,18 @@
 - use a single file to define Pig version rather than several
 
 ## Past Releases
+### 1.1.2 / September 13th, 2016
+
+- Pig 0.15 and 0.16 support
+- fixed [problem with auto complete on Macs](https://github.com/eyala/pig-eclipse/issues/6)
+- added tooltips for some reserved words (taken from the Pig documentation)
+- added "backup" tooltips for built in functions (when Pig jar is not in Eclipse workspace)
+
+### 1.1.1 / June 24th, 2015
+
+- toggle comment added (ctrl+shift+c) - to comment/uncomment a block using
+- find references added (ctrl+shift+g) - preliminary implementation, to find usages of macros
+
 ### 1.1.0 / March 29th, 2015
 
 - Pig 0.14 support
